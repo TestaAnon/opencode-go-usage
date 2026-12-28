@@ -1,0 +1,7 @@
+id = "oc-go-usage"
+name = "OpenCode Go Usage"
+version = "1.4.1"
+contract = "1.22"
+entry = "init.ts"
+capabilities = ["process"]
+description = "Shows OpenCode Go and Grok CLI weekly usage percentages in the desktop titlebar"
