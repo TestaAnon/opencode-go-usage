@@ -156,7 +156,7 @@ export default plugin.defineWindow((ctx) => {
         const monthly = usage.monthly
         const goLabel = loaded && monthly ? `Go ${Math.round(monthly.percent)}%` : "Go --%"
         const grokLabel = grokUsage ? `xSI ${Math.round(grokUsage.percent)}%` : "xSI --%"
-        const label = `${goLabel} ${grokLabel}`
+        const label = `${goLabel}  ·  ${grokLabel}`
         const lines = [
           "OpenCode Go",
           meterLine("Monthly", usage.monthly),

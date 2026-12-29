@@ -3,7 +3,7 @@
 OpenCode Desktop titlebar plugin showing two usage percentages in one pill:
 
 ```text
-Go 29% xSI 6%
+Go 29%  ·  xSI 6%
 ```
 
 - **Go** is the OpenCode Go usage (monthly, weekly, and 5-hour limits) from the OpenCode server usage API.
