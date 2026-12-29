@@ -1,6 +1,6 @@
-id = "oc-go-usage"
+id = "opencode-go-usage"
 name = "OpenCode Go Usage"
-version = "1.4.1"
+version = "1.4.2"
 contract = "1.22"
 entry = "init.ts"
 capabilities = ["process"]
